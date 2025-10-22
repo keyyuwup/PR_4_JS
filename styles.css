@@ -1,0 +1,47 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background-color: #f0f0f0;
+}
+
+.container {
+  max-width: 700px;
+  margin: auto;
+  padding: 15px;
+  background: white;
+  border: 1px solid #ccc;
+}
+
+h1 {
+    color: #333;
+    text-align: center;
+}
+h1, h2, h3 {
+  color: #444;
+}
+
+section {
+  margin-bottom: 20px;
+}
+
+button {
+  margin: 10px 0;
+  padding: 8px 16px;
+  background-color: #5E936C;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background-color: #3E5F44;
+}
+
+#library-output, #average-year, #unread-books, #tolkien-book,
+#games-output, #average-duration, #unplayed-games, #catan-game {
+  margin-top: 10px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  background-color: #fafafa;
+}
